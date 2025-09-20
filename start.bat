@@ -1,0 +1,1 @@
+start artifacts\FXServer.exe +exec server.cfg +set onesync_enableInfinity 1 +set onesync on +set sv_enforceGameBuild 3258 +set onesync_population false
